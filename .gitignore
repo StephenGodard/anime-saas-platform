@@ -6,3 +6,6 @@ tests/anime-saas-api.Tests/obj
 mysql/init/
 .windsurf/*
 .codex/config.toml
+.kiro
+
+/tmp/
