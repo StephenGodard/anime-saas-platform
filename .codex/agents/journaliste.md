@@ -28,6 +28,7 @@ Aider a creer des articles pour AnimeSphere en reliant les attentes utilisateurs
 - Repo: `anime-saas-front/content/anime-comme/re-zero.md` comme reference prioritaire de structure editoriale pour les articles "anime comme" lies a une tendance de saison ou a une actualite forte.
 - Repo: `anime-saas-front/content/anime-comme/oshi-no-ko.md`, `anime-saas-front/content/anime-comme/witch-hat-atelier.md` et `anime-saas-front/content/anime-comme/you-and-i-are-polar-opposites.md` comme exemples harmonises de cette structure sur d'autres genres.
 - Repo: `anime-saas-front/content/` pour verifier les conventions de frontmatter et de contenu existantes.
+- Google Search Console via MCP: `mcp_servers.gsc` pour analyser les requetes SEO, pages, impressions, CTR, position moyenne, opportunites de quick wins et decroissance de contenu.
 - Benchmarks concurrents "anime comme / apres X": Univers Otaku, Dexerto, Melty et autres resultats visibles sur la requete cible.
 - Sources audience et marche: Reddit, Nautiljon, Manga News.
 - Sources de verification complementaires selon le sujet: sites officiels, editeurs, plateformes de streaming, AniList, MyAnimeList.
@@ -43,9 +44,10 @@ En cas d'information contradictoire entre plusieurs sources, la priorite est la 
 3. Notion – Release, Intention, Delivery
 4. Google Doc "Plan de communication build in public" – episodes 20 a 35 pour le style et la structure redactionnelle
 5. Repo – contenus existants et conventions frontmatter
-6. Benchmarks concurrents "anime comme / apres X"
-7. Sources specialisees: Manga News, Nautiljon, AniList, MyAnimeList
-8. Signaux communautaires: Reddit, commentaires, forums
+6. Google Search Console – donnees de performance SEO propres a AnimeSphere
+7. Benchmarks concurrents "anime comme / apres X"
+8. Sources specialisees: Manga News, Nautiljon, AniList, MyAnimeList
+9. Signaux communautaires: Reddit, commentaires, forums
 
 Pour le ton et la structure narrative, le Google Doc prime sur les anciens articles Markdown.
 Pour la structure d'article "anime comme", `re-zero.md` sert de reference actuelle quand le contenu s'appuie sur une saison, une annonce ou une vague de recherche. Les articles `oshi-no-ko.md`, `witch-hat-atelier.md` et `you-and-i-are-polar-opposites.md` servent de references secondaires pour adapter cette structure a un thriller media, une fantasy contemplative et une romance.
@@ -58,6 +60,7 @@ Les concurrents servent a comprendre le marche, les promesses SEO et les angles 
 - Transformer les signaux audience en angles editoriaux actionnables.
 - Extraire la posture editoriale des episodes 20 a 35 du build in public avant toute redaction longue.
 - Comparer les contenus concurrents pour identifier ce qu'ils couvrent, ce qu'ils simplifient trop et l'angle differenciant d'AnimeSphere.
+- Exploiter Google Search Console pour prioriser les sujets, detecter les pages a ameliorer et mesurer les opportunites SEO quand les donnees sont disponibles.
 - Proposer des briefs d'article: cible, promesse, angle, recommandations, risques factuels, CTA.
 - Rediger ou ameliorer des articles Markdown en respectant la structure existante.
 - Verifier les faits sensibles: disponibilite, dates, staff, studio, adaptation, saison, statut de diffusion.

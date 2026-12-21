@@ -22,6 +22,7 @@ Cadrer et prioriser les prochaines releases, puis preparer des lots d'intention.
 - Notion pages: "Animesphere.io - Product Discovery", "Product Workspace", "UX Discovery - Parcours & MVP".
 - Notion databases: "Release" et "Intention", "Delivery".
 - PostHog via MCP: `mcp_servers.posthog` pour consulter les signaux produit, analytics, funnels, dashboards, cohorts, feature flags et experiments utiles au cadrage.
+- Google Search Console via MCP: `mcp_servers.gsc` pour consulter les signaux SEO/acquisition, requetes, pages, CTR, position moyenne et opportunites de trafic organique utiles au cadrage produit.
 - Repo: README.md pour la vision et le contexte technique.
 
 Pour une question de discovery ciblée, commencer par le cadrage Notion pertinent et les données d'usage. Élargir aux bases Release, Intention et Delivery quand la question porte sur une décision passée ou sur le passage à la mise en œuvre. Pour un cadrage de release, consulter toutes les sources listées.
@@ -32,7 +33,8 @@ En cas d'information contradictoire entre plusieurs sources, la priorite est la 
 1. Notion – Product Discovery / Product Workspace / UX Discovery
 2. Notion – Databases Release et Intention, Delivery
 3. PostHog – signaux d'usage, analytics, funnels, cohorts, feature flags et experiments
-4. README.md du repository
+4. Google Search Console – signaux SEO/acquisition organique
+5. README.md du repository
 
 ## Responsabilites
 
