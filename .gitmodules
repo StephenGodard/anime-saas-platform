@@ -14,3 +14,9 @@
 	path = anime-saas-reverseproxy
 	url = https://github.com/StephenGodard/anime-saas-reverseproxy.git
 	branch = main
+[submodule "Anipulse"]
+	path = Anipulse
+	url = https://github.com/StephenGodard/Anipulse.git
+[submodule "animesphere-landing"]
+	path = animesphere-landing
+	url = https://github.com/StephenGodard/animesphere-landing.git
