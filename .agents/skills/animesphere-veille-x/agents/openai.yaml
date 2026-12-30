@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animesphere · Veille X"
+  short_description: "Échanger avec les fans, une conversation à la fois"
+  default_prompt: "Lance $animesphere-veille-x et commence par les réponses reçues depuis le dernier bilan."
